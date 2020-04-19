@@ -4,4 +4,4 @@ I'm starting this repo primarily as a spot to collect notes - maybe this will be
 
 [new page]
 
-[a relative link](new-page.md)
+[a relative link](new-page)
