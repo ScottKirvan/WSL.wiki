@@ -1,3 +1,2 @@
-[Home][Home]
+[Home](wiki)
 
-[Home]: https://github.com/ScottKirvan/WSL/wiki
