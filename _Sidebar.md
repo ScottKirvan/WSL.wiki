@@ -1,5 +1,4 @@
-[Home](.)  
-[New Page](new-page)  
+[Home](.)   
 [ssh Setup](ssh-setup)  
 [Install WSL](Install-WSL)  
 [Home-Directories-and-Explorer](Home-Directories-and-Explorer)  
