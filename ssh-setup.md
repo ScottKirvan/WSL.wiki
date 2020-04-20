@@ -22,15 +22,10 @@ this isn't interesting in terms of WSL, but I'm always setting this stuff up, so
 
 Tip – If you have trouble copying the .pub file to your server, you might want to temporarily enable PasswordAuth on the server (using the above instructions) to complete the scp transfer and then disable PasswordAuth promptly after. [Proceed to complete steps 2 – 5 on server side]
 ## Do this from server machine (system running Bash on Ubuntu on Windows)
-
-    mkdir -p ~/.ssh/ [Pause to complete step 3 on client side]
-
-    cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
-
-    chmod 700 .ssh
-
-    chmod 600 .ssh/authorized_keys
-
-    rm .ssh/id_rsa.pub
+1. mkdir -p ~/.ssh/ [Pause to complete step 3 on client side]
+1. cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+1. chmod 700 .ssh
+1. chmod 600 .ssh/authorized_keys
+1. rm .ssh/id_rsa.pub
 
 To connect to your system running Bash on Ubuntu on Windows (server) from your client, run the following: ssh username@server-ip-address -p "your-port-here"
