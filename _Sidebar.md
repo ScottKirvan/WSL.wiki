@@ -2,3 +2,8 @@
 [New Page](new-page)  
 [ssh Setup](ssh-setup)  
 [Install WSL](Install-WSL)  
+[Home-Directories-and-Explorer](Home-Directories-and-Explorer)  
+[hosts-file](hosts-file)  
+[Linux-GUI-apps-in-Windows](Linux-GUI-apps-in-Windows)  
+[startup-files-in-win-10](startup-files-in-win-10)  
+[vi---vim---htop...-default-installs](vi---vim---htop...-default-installs)  
