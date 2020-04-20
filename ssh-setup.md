@@ -19,6 +19,7 @@ this isn't interesting in terms of WSL, but I'm always setting this stuff up, so
 1. cd ~/.ssh
 1. ssh-keygen -t rsa [Pause to complete step 1 on server side]
 1. scp -P "port-goes-here" ~/.ssh/id_rsa.pub username@server-ip-address:~/.ssh
+
 Tip – If you have trouble copying the .pub file to your server, you might want to temporarily enable PasswordAuth on the server (using the above instructions) to complete the scp transfer and then disable PasswordAuth promptly after. [Proceed to complete steps 2 – 5 on server side]
 ## Do this from server machine (system running Bash on Ubuntu on Windows)
 
