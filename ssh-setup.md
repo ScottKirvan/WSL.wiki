@@ -1,4 +1,4 @@
-## Guide for configuring Password SSH
+## Guide for configuring Password SSH -- NOTE: THIS DOESN'T WORK - NEED PASSWORDLESS START
 1. Edit `/etc/ssh/sshd_config` and change the listening port. For this demo I used port `22`
 1. Change `UsePrivilegeSeparation` to '`no`' (because the implementation of the Windows subsystem for Linux doesn't provide chroot)
 1. Change `PasswordAuthentication` to '`yes`'
@@ -27,3 +27,16 @@ Tip – If you have trouble copying the .pub file to your server, you might want
 1. `rm .ssh/id_rsa.pub`
 
 To connect to your system running Bash on Ubuntu on Windows (server) from your client, run the following: `ssh username@server-ip-address -p "your-port-here"`
+
+## Configure SSH to auto-start
+1. Open Windows `Task Scheduler`
+1. Click `Create Basic Task...`
+1. set Name: "Start Bash SSH Server" & Description: "Start the WSL SSh Serer via a bash command"
+1. click `Next`
+1. Set `Trigger` to `When the computer starts`
+1. click `Next`
+1. set 'Action' to 'Start a program'
+1. click `Next`
+1. under `Start a Program`, set Program/script: `%windir%\System32\bash.exe`
+1. set Add arguments(optional): `-c "sudo /etc/init.d/ssh start"`  
+_NOTE: This will require you enter your WSL password at startup_
