@@ -1,5 +1,3 @@
-this isn't interesting in terms of WSL, but I'm always setting this stuff up, so I'm including it for reference.
-
 ## Guide for configuring Password SSH
 1. Edit `/etc/ssh/sshd_config` and change the listening port. For this demo I used port `22`
 1. Change `UsePrivilegeSeparation` to '`no`' (because the implementation of the Windows subsystem for Linux doesn't provide chroot)
