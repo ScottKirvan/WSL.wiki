@@ -1,6 +1,6 @@
 In order to run a Linux GUI app, like Evince, the default pdf viewer app, you will need an X server that runs in windows.  I like Evince because it's simple, small, and will automatically reload and display your pdf file each time it changes on disk (like when you're editing and updating tex files).
 
-So first, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) and set it up to run automatically at startup.
+So first, install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) and set it up to run automatically at startup.  (accept the defaults and at the end of the install, save the config file to `%appdata%\Microsoft\Windows\Start Menu\Programs\Startup`).  See 
 
 then....
 
