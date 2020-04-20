@@ -2,8 +2,8 @@ this isn't interesting in terms of WSL, but I'm always setting this stuff up, so
 
 ## Guide for configuring Password SSH
 1. Edit `/etc/ssh/sshd_config` and change the listening port. For this demo I used port `2222`
-1. Change `UsePrivilegeSeparation` to 'no' (because the implementation of the Windows subsystem for Linux doesn't provide chroot)
-1. Change `PasswordAuthentication` to 'yes'
+1. Change `UsePrivilegeSeparation` to '`no`' (because the implementation of the Windows subsystem for Linux doesn't provide chroot)
+1. Change `PasswordAuthentication` to '`yes`'
 1. Add a firewall rule on the Windows side for SSH to your new listening port
 1. `sudo ssh-keygen -A`
 1. Restart the ssh service: `sudo service ssh restart` (Ignore the message: "initctl: Unable to connect to Upstart: Failed to connect to socket /com/ubuntu/upstart: Connection refused")
