@@ -1,7 +1,7 @@
 this isn't interesting in terms of WSL, but I'm always setting this stuff up, so I'm including it for reference.
 
 ## Guide for configuring Password SSH
-1. Edit `/etc/ssh/sshd_config` and change the listening port. For this demo I used port `2222`
+1. Edit `/etc/ssh/sshd_config` and change the listening port. For this demo I used port `22`
 1. Change `UsePrivilegeSeparation` to '`no`' (because the implementation of the Windows subsystem for Linux doesn't provide chroot)
 1. Change `PasswordAuthentication` to '`yes`'
 1. Add a firewall rule on the Windows side for SSH to your new listening port
@@ -10,7 +10,7 @@ this isn't interesting in terms of WSL, but I'm always setting this stuff up, so
 1. Test ssh connection locally with verbose mode enabled (verbose mode optional): `ssh localhost -p "your-port-here" -v`
 1. Test from another system. (All should be working)
 ## Guide for configuring Password-less SSH
-1. Edit `/etc/ssh/sshd_config` and change the listening port. For this demo I used `2222`
+1. Edit `/etc/ssh/sshd_config` and change the listening port. For this demo I used `22`
 1. Change the `UsePrivilegeSeparation` to '`no`' (because the implementation of the Windows subsystem for Linux doesn't provide chroot)
 1. Add a firewall rule on the Windows side for ssh to your new listening port
 1. `sudo ssh-keygen -A`
