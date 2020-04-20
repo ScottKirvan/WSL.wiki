@@ -1,0 +1,26 @@
+In order to run a Linux GUI app, like Evince, the default pdf viewer app, you will need an X server that runs in windows.  I like Evince because it's simple, small, and will automatically reload and display your pdf file each time it changes on disk (like when you're editing and updating tex files).
+
+So first, install VcXsrv and set it up to run automatically at startup.
+
+then....
+
+## Configure bash to use the local X server
+
+1. In bash run:  
+    `echo "export DISPLAY=localhost:0.0" >> ~/.bashrc`
+1. To have the configuration changes take effect, restart bash, or run:  
+    `. ~/.bashrc`
+
+## Test a graphical application
+1. Install x11-apps  
+    `sudo apt-get install x11-apps`
+2. Run `xeyes`
+
+A new window will open, containing a pair of eyes that will follow your mouse movements.
+##Running remote GUI applications over SSH
+
+To use a GUI application from a server, simply use the -X switch with the ssh command, for example:
+
+`ssh -X user@server.example.com`
+
+And run the GUI application from the shell prompt.
