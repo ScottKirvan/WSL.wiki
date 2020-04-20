@@ -11,3 +11,6 @@ I stopped using Windows in about 2008, for reasons(tm).  From there I went to Ap
 I recently installed Windows 10 on a new machine for a toy project, and was impressed with some of what I found -- then more recently I built a new machine and bought a laptop, coincidentally as WSL was starting to gain some traction.  TBH, I'm really pretty surprised.  Included here will be notes, some from me, some copy/pasted from other sources, to help remind myself of the things I've been doing to get things set up and working the way I like.
 
 oh - and BTW - VSCode, WSL, Win10...  Jeebus Microsoft - nice job - I feel like I'm in a professional operating system again.
+
+Unrelated, but cool:  http://rogerdudler.github.io/git-guide/
+
