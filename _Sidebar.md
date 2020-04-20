@@ -6,3 +6,4 @@
 [Linux-GUI-apps-in-Windows](Linux-GUI-apps-in-Windows)  
 [startup-files-in-win-10](startup-files-in-win-10)  
 [vi---vim---htop...-default-installs](vi---vim---htop...-default-installs)  
+[Visual-Studio-Code-&-WSL](Visual-Studio-Code-&-WSL)  
