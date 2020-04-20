@@ -1,3 +1,3 @@
 [Home](.)  
-[New Page](new-page)
+[New Page](new-page)  
 [ssh Setup](ssh-setup)
