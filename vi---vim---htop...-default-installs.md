@@ -9,3 +9,9 @@ TODO:  I'll toss my vim.rc in here
 2. To disable the beep also in `vim` you need to add `set visualbell` in your `~/.vimrc` file.
 3. To disable the beep also in `less` (i.e. also in man pages and when using "`git diff`") you need to add `export LESS="$LESS -R -Q` in your `~/.profile` file.
 
+## Mouse Copy/Paste in tmux
+This is unrelated to WSL, really, but I've started using tmux a lot more lately.  I've gotten used to using my mouse to select text and copy/paste things around - in tmux, this doesn't work...  well, actually it does, but it's just slightly different:
+1. Copy: shift + mouse-select the text, then hit enter or right mouse button to put the text into the clipboard buffer.
+2. Paste: shift key + right button
+
+
