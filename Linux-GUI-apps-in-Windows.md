@@ -17,7 +17,7 @@ then....
 2. Run `xeyes`
 
 A new window will open, containing a pair of eyes that will follow your mouse movements.
-##Running remote GUI applications over SSH
+## Running remote GUI applications over SSH
 
 To use a GUI application from a server, simply use the -X switch with the ssh command:
 
