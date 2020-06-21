@@ -41,3 +41,6 @@ To connect to your system running Bash on Ubuntu on Windows (server) from your c
 1. set Add arguments(optional): `-c "sudo /etc/init.d/ssh start"`  
 _NOTE: This will require you enter your WSL password at startup_  
 NOTE:  I don't think this is going to work until I figure out how to run `sudo service ssh --full-restart` without a password.  I tried modifying `sudo visudo` to let me start sshd without passwords, but I can't get it to work in wsl.
+
+fix:  Win10 has OpenSSH available as part of the install -- see here:
+https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse
