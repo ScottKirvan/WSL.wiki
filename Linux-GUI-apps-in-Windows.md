@@ -24,3 +24,7 @@ To use a GUI application from a server, simply use the -X switch with the ssh co
 `ssh -X user@server.example.com`
 
 And run the GUI application from the shell prompt.
+
+# THIS NO LONGER WORKS
+see these instruction instead:
+https://skeptric.com/wsl2-xserver/
