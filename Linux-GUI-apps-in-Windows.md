@@ -28,3 +28,5 @@ And run the GUI application from the shell prompt.
 # THIS NO LONGER WORKS
 see these instruction instead:
 https://skeptric.com/wsl2-xserver/
+
+also, I had to go to the properties page of both the the "stop signed" "XcXsrv windows xserver" inbound rules and set General | Action to "Allow the connection" - *sigh*  I don't think this is the proper solution, but it allows me to keep my public firewall on
