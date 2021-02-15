@@ -14,3 +14,5 @@ oh - and BTW - VSCode, WSL, Win10...  Jeebus Microsoft - nice job - I feel like 
 
 Unrelated, but cool:  http://rogerdudler.github.io/git-guide/
 
+more notes to steal and add to wiki - good wsl2 stuff:  https://www.sitepoint.com/wsl2/
+
