@@ -12,7 +12,5 @@ I recently installed Windows 10 on a new machine for a toy project, and was impr
 
 oh - and BTW - VSCode, WSL, Win10...  Jeebus Microsoft - nice job - I feel like I'm in a professional operating system again.
 
-Unrelated, but cool:  http://rogerdudler.github.io/git-guide/
-
 more notes to steal and add to wiki - good wsl2 stuff:  https://www.sitepoint.com/wsl2/
 
