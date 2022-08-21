@@ -7,6 +7,6 @@
 [startup-files-in-win-10](startup-files-in-win-10)  
 [vi---vim---htop...-default-installs](vi---vim---htop...-default-installs)  
 [Visual-Studio-Code-&-WSL](Visual-Studio-Code-&-WSL)  
-[Batchfiles in WSL](batchfiles-in-wsl)<br>
-[mount network drive in wsl](mount-network-drive)
-[mount network drive in wsl xx](mount-network-drive_xx)
+[Batchfiles in WSL](batchfiles-in-wsl)  
+[mount network drive in wsl](mount-network-drive)  
+[mount network drive in wsl xx](mount-network-drive_xx)  
