@@ -9,5 +9,5 @@
 [Visual-Studio-Code-&-WSL](Visual-Studio-Code-&-WSL)  
 [Batchfiles in WSL](batchfiles-in-wsl)  
 [mount network drive in wsl](mount-network-drive)  
-[git mini guide](http://rogerdudler.github.io/git-guide/)
+[git mini guide](http://rogerdudler.github.io/git-guide/)  
 [markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
