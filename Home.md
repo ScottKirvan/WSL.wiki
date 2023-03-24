@@ -2,6 +2,8 @@ Welcome to the WSL wiki!
 
 I'm starting this repo primarily as a spot to collect notes - maybe this will be useful to others :-)
 
+WSL2 Commands:  https://learn.microsoft.com/en-us/windows/wsl/basic-commands
+
 ## Background
 
 I began programming in Unix in college, became a professional programmer on the Amiga, and eventually  made the move to developing customer focused software on Windows.  
