@@ -4,6 +4,12 @@ I'm starting this repo primarily as a spot to collect notes - maybe this will be
 
 WSL2 Commands:  https://learn.microsoft.com/en-us/windows/wsl/basic-commands
 
+Tail logfiles in WSL -- (`tail -f` doesn't work)
+```bash
+tail  -f ---disable-inotify file
+```
+> **NOTE** There are **3** dashes in before the `disable-inofity`
+
 ## Background
 
 I began programming in Unix in college, became a professional programmer on the Amiga, and eventually  made the move to developing customer focused software on Windows.  
