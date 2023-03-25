@@ -8,7 +8,7 @@ Tail logfiles in WSL -- (`tail -f` doesn't work)
 ```bash
 tail  -f ---disable-inotify file
 ```
-> **Note** There are **3** dashes in before the `disable-inofity`
+> ***Note*** There are **3** dashes in before the `disable-inofity`
 
 ## Background
 
